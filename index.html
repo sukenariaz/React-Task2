@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fintech</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <a href="#" class="logo">
+            Fintech<span>.</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#">Platform</a>
+            <a href="#">Company</a>
+            <a href="#">Industries</a>
+            <a href="#">Resources</a>
+        </nav>
+
+        <div class="nav-buttons">
+
+            <button class="sign-in">
+                SIGN IN
+            </button>
+
+            <button class="sign-up">
+                SIGN UP
+            </button>
+
+        </div>
+
+        <button class="menu-btn">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+
+        <section class="hero">
+
+            <!-- LEFT SIDE -->
+
+            <div class="hero-content">
+
+                <h1>
+                    All banks are
+                    <br>
+                    worried about
+                    <br>
+                    fintech ind.
+                </h1>
+
+                <p class="hero-description">
+                    We help you get paid any way you want, with the least amount
+                    of hassle. It's just one of the reasons we are the most
+                    trusted name.
+                </p>
+
+
+                <!-- EMAIL FORM -->
+
+                <div class="email-form">
+
+                    <input
+                        type="email"
+                        placeholder="Business email"
+                    >
+
+                    <button>
+                        Get started
+                    </button>
+
+                </div>
+
+
+                <!-- STATISTICS -->
+
+                <div class="stats">
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon">
+                            ▣
+                        </div>
+
+                        <div class="stat-info">
+
+                            <span>Total Earning</span>
+
+                            <strong>$22k</strong>
+
+                            <small>
+                                +10.80%
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon">
+                            ▣
+                        </div>
+
+                        <div class="stat-info">
+
+                            <span>Withdraw</span>
+
+                            <strong>$10k</strong>
+
+                            <small>
+                                +05.80%
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon">
+                            ✓
+                        </div>
+
+                        <div class="stat-info">
+
+                            <span>Total Projects</span>
+
+                            <strong>15</strong>
+
+                            <small>
+                                +10.80%
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE -->
+
+            <div class="hero-image">
+
+                <!-- Yellow circle -->
+                <div class="yellow-circle"></div>
+
+                <!-- Decorative circles -->
+                <div class="decor-circle green-circle"></div>
+                <div class="decor-circle yellow-small"></div>
+
+                <div class="decor-circle green-circle-2"></div>
+                <div class="decor-circle yellow-small-2"></div>
+
+                <!-- Woman -->
+                <img
+                    src="woman.png"
+                    alt="Fintech woman"
+                    class="woman"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURES ================= -->
+
+        <section class="features">
+
+            <!-- FEATURE 1 -->
+
+            <div class="feature">
+
+                <div class="feature-icon">
+
+                    <div class="feature-circle green"></div>
+
+                    <div class="credit-card">
+
+                        <div class="card-line"></div>
+
+                    </div>
+
+                    <div class="feature-circle yellow"></div>
+
+                </div>
+
+                <h3>
+                    Improved collection
+                    <br>
+                    performance
+                </h3>
+
+            </div>
+
+
+            <!-- FEATURE 2 -->
+
+            <div class="feature">
+
+                <div class="feature-icon">
+
+                    <div class="feature-circle yellow"></div>
+
+                    <div class="wallet">
+
+                        <div class="wallet-dot"></div>
+
+                    </div>
+
+                    <div class="feature-circle green second"></div>
+
+                </div>
+
+                <h3>
+                    Convenient, local
+                    <br>
+                    payment options
+                </h3>
+
+            </div>
+
+
+            <!-- FEATURE 3 -->
+
+            <div class="feature">
+
+                <div class="money-icon">
+
+                    <div class="euro">
+                        €
+                    </div>
+
+                    <div class="dollar">
+                        $
+                    </div>
+
+                </div>
+
+                <h3>
+                    The best price
+                    <br>
+                    guarantee
+                </h3>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= MOBILE MENU ================= -->
+
+    <div class="mobile-menu">
+
+        <a href="#">Platform</a>
+        <a href="#">Company</a>
+        <a href="#">Industries</a>
+        <a href="#">Resources</a>
+
+    </div>
+
+
+    <script>
+
+        const menuBtn = document.querySelector(".menu-btn");
+        const mobileMenu = document.querySelector(".mobile-menu");
+
+        menuBtn.addEventListener("click", () => {
+
+            mobileMenu.classList.toggle("active");
+
+        });
+
+    </script>
+
+</body>
+</html>

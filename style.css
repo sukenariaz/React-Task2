@@ -1,0 +1,1419 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    color: #202020;
+    background: #fffefa;
+    overflow-x: hidden;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar {
+    width: 100%;
+    height: 96px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 8%;
+
+    background: #ffffff;
+
+    position: relative;
+    z-index: 100;
+
+    animation: navbarDown 0.8s ease forwards;
+}
+
+
+@keyframes navbarDown {
+
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* LOGO */
+
+.logo {
+    font-size: 23px;
+    font-weight: 700;
+
+    letter-spacing: -0.5px;
+
+    transition: 0.3s ease;
+}
+
+.logo span {
+    color: #ffd329;
+    font-size: 31px;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+
+/* NAV LINKS */
+
+.nav-links {
+    display: flex;
+
+    gap: 42px;
+
+    margin-left: 70px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+
+    position: relative;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -7px;
+
+    width: 0;
+    height: 2px;
+
+    background: #ffd329;
+
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #111;
+
+    transform: translateY(-2px);
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+/* NAV BUTTONS */
+
+.nav-buttons {
+    margin-left: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+.nav-buttons button {
+    height: 43px;
+
+    padding: 0 28px;
+
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 0.3px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+
+/* SIGN IN */
+
+.sign-in {
+    background: #ffffff;
+
+    border: 1px solid #555;
+
+    color: #333;
+}
+
+.sign-in:hover {
+    background: #202020;
+
+    color: #ffffff;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* SIGN UP */
+
+.sign-up {
+    background: #202020;
+
+    color: white;
+
+    border: 1px solid #202020;
+}
+
+.sign-up:hover {
+    background: #ffd329;
+
+    border-color: #ffd329;
+
+    color: #202020;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(255, 211, 41, 0.35);
+}
+
+
+/* MENU */
+
+.menu-btn {
+    display: none;
+
+    border: none;
+
+    background: transparent;
+
+    font-size: 25px;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero {
+    width: 100%;
+
+    min-height: 585px;
+
+    display: flex;
+
+    position: relative;
+
+    background: #ffffff;
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   HERO CONTENT
+===================================================== */
+
+.hero-content {
+    width: 55%;
+
+    padding-left: 8%;
+
+    padding-top: 38px;
+
+    position: relative;
+
+    z-index: 10;
+
+    animation: heroLeft 1s ease forwards;
+}
+
+
+@keyframes heroLeft {
+
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* HEADING */
+
+.hero-content h1 {
+    font-size: clamp(48px, 5vw, 63px);
+
+    line-height: 1.23;
+
+    letter-spacing: -2.5px;
+
+    font-weight: 700;
+
+    margin-bottom: 23px;
+}
+
+
+/* DESCRIPTION */
+
+.hero-description {
+    max-width: 510px;
+
+    color: #a5a5a5;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    margin-bottom: 29px;
+}
+
+
+/* =====================================================
+   EMAIL FORM
+===================================================== */
+
+.email-form {
+    width: 365px;
+
+    height: 52px;
+
+    border: 1.5px solid #777;
+
+    border-radius: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    background: #ffffff;
+
+    overflow: hidden;
+
+    transition:
+        box-shadow 0.3s ease,
+        transform 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.email-form:focus-within {
+    border-color: #ffd329;
+
+    box-shadow:
+        0 8px 25px rgba(255, 211, 41, 0.2);
+
+    transform: translateY(-2px);
+}
+
+
+.email-form input {
+    width: 67%;
+
+    height: 100%;
+
+    border: none;
+
+    outline: none;
+
+    padding-left: 21px;
+
+    font-size: 12px;
+
+    color: #333;
+}
+
+.email-form input::placeholder {
+    color: #aaa;
+}
+
+
+.email-form button {
+    width: 120px;
+
+    height: 100%;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #ffd329;
+
+    color: #222;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.email-form button:hover {
+    background: #202020;
+
+    color: white;
+
+    transform: scale(1.03);
+}
+
+
+/* =====================================================
+   STATISTICS
+===================================================== */
+
+.stats {
+    display: flex;
+
+    gap: 27px;
+
+    margin-top: 55px;
+}
+
+
+.stat-card {
+    width: 145px;
+
+    min-height: 76px;
+
+    background: #ffffff;
+
+    padding: 11px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.07);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-8px) scale(1.03);
+
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+
+/* STAT ICON */
+
+.stat-icon {
+    width: 32px;
+    height: 32px;
+
+    min-width: 32px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background: #ffd329;
+
+    color: white;
+
+    font-size: 15px;
+}
+
+
+/* STAT TEXT */
+
+.stat-info {
+    display: flex;
+
+    flex-direction: column;
+}
+
+.stat-info span {
+    font-size: 8px;
+
+    color: #aaa;
+
+    margin-bottom: 2px;
+}
+
+.stat-info strong {
+    font-size: 17px;
+
+    line-height: 18px;
+}
+
+.stat-info small {
+    font-size: 7px;
+
+    color: #aaa;
+}
+
+
+/* =====================================================
+   HERO IMAGE SIDE
+===================================================== */
+
+.hero-image {
+    width: 45%;
+
+    min-height: 585px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    animation: heroRight 1s ease forwards;
+}
+
+
+@keyframes heroRight {
+
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* =====================================================
+   YELLOW CIRCLE
+===================================================== */
+
+.yellow-circle {
+    width: 530px;
+    height: 530px;
+
+    background: #ffd329;
+
+    border-radius: 50%;
+
+    position: absolute;
+
+    right: -105px;
+
+    top: 165px;
+
+    transition: transform 0.8s ease;
+}
+
+
+/* =====================================================
+   WOMAN
+===================================================== */
+
+.woman {
+    position: absolute;
+
+    z-index: 5;
+
+    height: 570px;
+
+    width: auto;
+
+    max-width: none;
+
+    bottom: 0;
+
+    left: 15px;
+
+    object-fit: contain;
+
+    transition:
+        transform 0.6s ease,
+        filter 0.6s ease;
+
+    animation: womanFloat 4s ease-in-out infinite;
+}
+
+
+@keyframes womanFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+
+}
+
+
+.hero-image:hover .woman {
+    transform: translateY(-8px) scale(1.015);
+
+    filter: drop-shadow(
+        0 15px 15px rgba(0, 0, 0, 0.08)
+    );
+}
+
+.hero-image:hover .yellow-circle {
+    transform: scale(1.03);
+}
+
+
+/* =====================================================
+   DECORATIVE CIRCLES
+===================================================== */
+
+.decor-circle {
+    position: absolute;
+
+    border-radius: 50%;
+
+    z-index: 8;
+
+    pointer-events: none;
+}
+
+
+/* GREEN */
+
+.green-circle {
+    width: 40px;
+    height: 40px;
+
+    background: rgba(71, 211, 155, 0.7);
+
+    left: 0;
+
+    top: 420px;
+
+    animation:
+        circleFloat 3s ease-in-out infinite;
+}
+
+
+/* YELLOW */
+
+.yellow-small {
+    width: 36px;
+    height: 36px;
+
+    background: rgba(255, 211, 41, 0.8);
+
+    left: 25px;
+
+    top: 440px;
+
+    animation:
+        circleFloat 3s ease-in-out infinite 0.4s;
+}
+
+
+/* SECOND GREEN */
+
+.green-circle-2 {
+    width: 38px;
+    height: 38px;
+
+    background: rgba(71, 211, 155, 0.55);
+
+    left: -70px;
+
+    top: 115px;
+
+    animation:
+        circleFloat 3.5s ease-in-out infinite;
+}
+
+
+/* SECOND YELLOW */
+
+.yellow-small-2 {
+    width: 34px;
+    height: 34px;
+
+    background: rgba(255, 211, 41, 0.65);
+
+    left: -50px;
+
+    top: 130px;
+
+    animation:
+        circleFloat 3.5s ease-in-out infinite 0.5s;
+}
+
+
+@keyframes circleFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+}
+
+
+/* =====================================================
+   FEATURES SECTION
+===================================================== */
+
+.features {
+    width: 100%;
+
+    min-height: 420px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    padding:
+        120px
+        10%
+        70px;
+
+    background: #fffef9;
+}
+
+
+.feature {
+    width: 30%;
+
+    text-align: center;
+
+    padding: 10px;
+
+    border-radius: 15px;
+
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.feature:hover {
+    transform: translateY(-12px);
+
+    background: #ffffff;
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.07);
+}
+
+
+/* =====================================================
+   FEATURE ICON
+===================================================== */
+
+.feature-icon {
+    height: 75px;
+
+    position: relative;
+
+    margin-bottom: 27px;
+}
+
+
+/* CIRCLES */
+
+.feature-circle {
+    position: absolute;
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+}
+
+.feature-circle.green {
+    background: rgba(71, 211, 155, 0.7);
+
+    left: 31%;
+
+    top: 0;
+}
+
+.feature-circle.yellow {
+    background: rgba(255, 211, 41, 0.75);
+
+    left: 46%;
+
+    top: 10px;
+}
+
+.feature-circle.second {
+    left: 47%;
+}
+
+
+/* =====================================================
+   CREDIT CARD ICON
+===================================================== */
+
+.credit-card {
+    width: 72px;
+    height: 45px;
+
+    border: 4px solid #686868;
+
+    border-radius: 7px;
+
+    position: absolute;
+
+    left: 40%;
+
+    top: 13px;
+
+    background: transparent;
+
+    transition: transform 0.4s ease;
+}
+
+.feature:hover .credit-card {
+    transform: rotate(-5deg) scale(1.08);
+}
+
+
+.card-line {
+    position: absolute;
+
+    width: 60px;
+    height: 4px;
+
+    background: #686868;
+
+    left: 2px;
+
+    top: 18px;
+}
+
+
+/* =====================================================
+   WALLET
+===================================================== */
+
+.wallet {
+    width: 64px;
+    height: 50px;
+
+    border: 4px solid #686868;
+
+    border-radius: 7px;
+
+    position: absolute;
+
+    left: 40%;
+
+    top: 10px;
+
+    transition: transform 0.4s ease;
+}
+
+.feature:hover .wallet {
+    transform: rotate(5deg) scale(1.08);
+}
+
+
+.wallet-dot {
+    width: 17px;
+    height: 17px;
+
+    border-radius: 50%;
+
+    border: 3px solid #686868;
+
+    background: #ffd329;
+
+    position: absolute;
+
+    right: -10px;
+
+    top: 13px;
+}
+
+
+/* =====================================================
+   MONEY ICON
+===================================================== */
+
+.money-icon {
+    height: 75px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.money-icon div {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    font-size: 25px;
+
+    font-weight: 500;
+
+    transition:
+        transform 0.4s ease;
+}
+
+.euro {
+    background: #666;
+
+    margin-right: -8px;
+
+    margin-top: -8px;
+}
+
+.dollar {
+    background: #666;
+
+    margin-top: 20px;
+}
+
+.feature:hover .euro {
+    transform: translateY(-5px);
+}
+
+.feature:hover .dollar {
+    transform: translateY(5px);
+}
+
+
+/* =====================================================
+   FEATURE TEXT
+===================================================== */
+
+.feature h3 {
+    font-size: 17px;
+
+    line-height: 1.4;
+
+    font-weight: 600;
+
+    transition:
+        color 0.3s ease;
+}
+
+.feature:hover h3 {
+    color: #111;
+}
+
+
+/* =====================================================
+   MOBILE MENU
+===================================================== */
+
+.mobile-menu {
+    display: none;
+
+    position: fixed;
+
+    z-index: 200;
+
+    top: 80px;
+
+    left: 0;
+
+    width: 100%;
+
+    background: white;
+
+    padding: 25px;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-menu a {
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: color 0.3s ease;
+}
+
+.mobile-menu a:hover {
+    color: #e4b800;
+}
+
+.mobile-menu.active {
+    display: flex;
+
+    animation: mobileMenu 0.3s ease;
+}
+
+
+@keyframes mobileMenu {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        margin-left: 40px;
+
+        gap: 25px;
+    }
+
+    .hero-content {
+        padding-left: 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-image {
+        width: 48%;
+    }
+
+    .yellow-circle {
+        width: 470px;
+        height: 470px;
+
+        right: -120px;
+
+        top: 190px;
+    }
+
+    .woman {
+        height: 520px;
+
+        left: -5px;
+    }
+
+    .stats {
+        gap: 15px;
+    }
+
+    .stat-card {
+        width: 130px;
+    }
+
+    .features {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+
+/* =====================================================
+   TABLET / SMALL LAPTOP
+===================================================== */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        height: 82px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-buttons {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+
+        margin-left: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+
+        min-height: auto;
+    }
+
+    .hero-content {
+        width: 100%;
+
+        padding:
+            55px
+            7%
+            30px;
+    }
+
+    .hero-content h1 {
+        font-size: 52px;
+    }
+
+    .hero-description {
+        max-width: 600px;
+    }
+
+    .hero-image {
+        width: 100%;
+
+        height: 520px;
+
+        min-height: 520px;
+    }
+
+    .yellow-circle {
+        width: 500px;
+        height: 500px;
+
+        right: 50%;
+
+        transform: translateX(50%);
+
+        top: 100px;
+    }
+
+    .hero-image:hover .yellow-circle {
+        transform:
+            translateX(50%)
+            scale(1.03);
+    }
+
+    .woman {
+        height: 520px;
+
+        left: 50%;
+
+        transform: translateX(-50%);
+    }
+
+    .hero-image:hover .woman {
+        transform:
+            translateX(-50%)
+            translateY(-8px)
+            scale(1.015);
+    }
+
+    .green-circle {
+        left: 35%;
+        top: 370px;
+    }
+
+    .yellow-small {
+        left: 38%;
+        top: 390px;
+    }
+
+    .features {
+        padding-top: 90px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-buttons {
+        gap: 8px;
+    }
+
+    .nav-buttons button {
+        height: 38px;
+
+        padding: 0 15px;
+
+        font-size: 10px;
+    }
+
+    .menu-btn {
+        font-size: 22px;
+
+        margin-left: 7px;
+    }
+
+
+    /* HERO */
+
+    .hero-content {
+        padding:
+            45px
+            22px
+            30px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+
+        line-height: 1.25;
+
+        letter-spacing: -1.5px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+
+        line-height: 1.7;
+    }
+
+
+    /* FORM */
+
+    .email-form {
+        width: 100%;
+
+        height: 52px;
+    }
+
+    .email-form input {
+        width: 63%;
+    }
+
+    .email-form button {
+        width: 37%;
+    }
+
+
+    /* STATS */
+
+    .stats {
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(3, 1fr);
+
+        gap: 8px;
+
+        margin-top: 45px;
+    }
+
+    .stat-card {
+        width: 100%;
+
+        min-height: 78px;
+
+        padding: 8px;
+
+        gap: 6px;
+    }
+
+    .stat-icon {
+        width: 27px;
+        height: 27px;
+
+        min-width: 27px;
+
+        font-size: 12px;
+    }
+
+    .stat-info span {
+        font-size: 6.5px;
+    }
+
+    .stat-info strong {
+        font-size: 14px;
+    }
+
+    .stat-info small {
+        font-size: 6px;
+    }
+
+
+    /* IMAGE */
+
+    .hero-image {
+        height: 450px;
+
+        min-height: 450px;
+    }
+
+    .yellow-circle {
+        width: 400px;
+        height: 400px;
+
+        top: 100px;
+    }
+
+    .woman {
+        height: 450px;
+    }
+
+    .green-circle {
+        left: 18%;
+
+        top: 320px;
+    }
+
+    .yellow-small {
+        left: 25%;
+
+        top: 340px;
+    }
+
+
+    /* FEATURES */
+
+    .features {
+        min-height: auto;
+
+        padding:
+            80px
+            25px;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 60px;
+    }
+
+    .feature {
+        width: 100%;
+
+        max-width: 300px;
+    }
+
+    .feature h3 {
+        font-size: 16px;
+    }
+
+    .feature-icon {
+        margin-bottom: 25px;
+    }
+}
+
+
+/* =====================================================
+   VERY SMALL PHONES
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .nav-buttons {
+        display: none;
+    }
+
+    .menu-btn {
+        margin-left: auto;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        width: 100%;
+
+        justify-content: flex-start;
+
+        padding-left: 15px;
+    }
+
+    .hero-image {
+        height: 400px;
+
+        min-height: 400px;
+    }
+
+    .woman {
+        height: 400px;
+    }
+
+    .yellow-circle {
+        width: 360px;
+        height: 360px;
+    }
+}
